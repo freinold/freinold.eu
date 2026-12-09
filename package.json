@@ -1,8 +1,8 @@
 {
   "devDependencies": {
     "husky": "9.1.7",
-    "lint-staged": "17.6.3",
-    "prettier": "3.9.10",
+    "lint-staged": "17.7.0",
+    "prettier": "3.10.2",
     "vitepress": "1.6.4"
   },
   "scripts": {
